@@ -1,0 +1,18 @@
+{
+  "name": "zero-prompt-profile-security-baseline",
+  "version": "0.1.0",
+  "description": "zero-prompt profile: security baseline — no hardcoded secrets, OWASP basics, PreToolUse guardrails",
+  "type": "module",
+  "files": [
+    "profile.json",
+    "CLAUDE.md",
+    "settings.json",
+    "hooks/"
+  ],
+  "keywords": ["zero-prompt", "claude-code", "security", "owasp", "profile"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RajuRoopani/zero-prompt-profile-security-baseline"
+  }
+}

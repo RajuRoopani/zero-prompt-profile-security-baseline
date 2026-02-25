@@ -1,0 +1,11 @@
+{
+  "name": "security-baseline",
+  "displayName": "Security Baseline",
+  "description": "Universal security guardrails: blocks hardcoded secrets, enforces OWASP basics, audits sensitive file writes. Compatible with every stack.",
+  "version": "0.1.0",
+  "tags": ["security", "owasp", "secrets", "baseline", "universal"],
+  "compatibleStacks": ["*"],
+  "hooks": {
+    "PreToolUse": ["hooks/no-secrets.sh"]
+  }
+}
